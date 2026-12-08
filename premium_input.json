@@ -1,0 +1,30 @@
+{
+  "age": 32,
+  "weight": 72.5,
+  "height": 1.75,
+  "income_lpa": 14.5,
+  "smoker": false,
+  "city": "Bangalore",
+  "occupation": "private_job"
+}
+
+
+{
+  "age": 48,
+  "weight": 88.0,
+  "height": 1.70,
+  "income_lpa": 24.0,
+  "smoker": true,
+  "city": "Jaipur",
+  "occupation": "business_owner"
+}
+
+{
+  "age": 64,
+  "weight": 68.0,
+  "height": 1.65,
+  "income_lpa": 8.5,
+  "smoker": false,
+  "city": "Shimla",
+  "occupation": "government_job"
+}
